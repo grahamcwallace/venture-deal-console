@@ -37,7 +37,7 @@ Scores help prioritize research against investment criteria. They are not predic
 
 ## Repository status
 
-This repository currently contains a portfolio case study. A sanitized demo and screenshots can be added separately. The original internal application and employer datasets are not included.
+This repository currently contains a portfolio case study. A sanitized demo and screenshots are added. The original internal application and employer datasets are not included.
 
 ## About me
 
